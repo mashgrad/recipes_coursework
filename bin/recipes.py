@@ -6,9 +6,9 @@
 Запуск: python -m bin.recipes
 """
 import ctypes
-from example.cookbook import Cookbook
-from example.recipe import Recipe
-from example.ingredient import Ingredient
+from recipes_package.cookbook import Cookbook
+from recipes_package.recipe import Recipe
+from recipes_package.ingredient import Ingredient
 
 # Принудительно включаем кодировку UTF-8 в консоли Windows
 if hasattr(ctypes, 'windll'):

@@ -6,9 +6,9 @@
 """
 import unittest
 
-from example.ingredient import Ingredient
-from example.recipe import Recipe
-from example.cookbook import Cookbook
+from recipes_package.ingredient import Ingredient
+from recipes_package.recipe import Recipe
+from recipes_package.cookbook import Cookbook
 
 
 class TestIngredient(unittest.TestCase):
