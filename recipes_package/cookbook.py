@@ -9,8 +9,6 @@ from .recipe import Recipe
 class Cookbook:
     """
     Класс книги рецептов
-
-    :param name: название книги (по умолчанию "Моя кулинарная книга")
     """
 
     def __init__(self, name="Кулинарная книга"):
