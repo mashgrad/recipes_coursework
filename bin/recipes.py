@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
 """
-Главный скрипт курсовой работы
-Интерактивный интерфейс для работы с книгой рецептов
+Главный скрипт курсовой работы.
+Интерактивный интерфейс для работы с книгой рецептов.
 Запуск: python -m bin.recipes
 """
 import ctypes
@@ -53,7 +53,7 @@ if __name__ == "__main__":
                 book.add_recipe(recipe)
                 print(f"Рецепт '{title}' успешно добавлен!")
             except Exception as e:
-                print(f"!!! ОШИБКА: {type(e).__name__} - {e}")
+                print(f"!!! Ошибка: {type(e).__name__} - {e}")
 
         elif choice == "2":
             title = input("Введите название рецепта для удаления: ").strip()
@@ -67,7 +67,6 @@ if __name__ == "__main__":
             recipe = book.get_recipe(title)
             if recipe is None:
                 print(f"Рецепт '{title}' не найден.")
-                input("\nНажмите Enter, чтобы продолжить")
                 continue
 
             name = input("Введите название ингредиента: ").strip()
@@ -85,7 +84,6 @@ if __name__ == "__main__":
             recipe = book.get_recipe(title)
             if recipe is None:
                 print(f"Рецепт '{title}' не найден.")
-                input("\nНажмите Enter, чтобы продолжить")
                 continue
 
             name = input("Введите название ингредиента для удаления: ").strip()
@@ -111,7 +109,7 @@ if __name__ == "__main__":
             if not shopping:
                 print("Список покупок пуст (нет рецептов или ингредиентов).")
             else:
-                print("\nСПИСОК ПОКУПОК:")
+                print("\n Список покупок:")
                 for key in sorted(shopping):
                     print(f"  - {shopping[key]['name']}: {shopping[key]['amount']} ед.")
 
@@ -119,7 +117,6 @@ if __name__ == "__main__":
             ingredients_str = input("Введите ингредиенты через запятую: ").strip()
             if not ingredients_str:
                 print("Вы не ввели ни одного ингредиента.")
-                input("\nНажмите Enter, чтобы продолжить")
                 continue
 
             ingredients_list = [x.strip() for x in ingredients_str.split(",") if x.strip()]
@@ -146,6 +143,4 @@ if __name__ == "__main__":
 
         else:
             print("Неверный выбор. Пожалуйста, введите число от 0 до 9.")
-
-        if choice != "0":
-            input("\nНажмите Enter, чтобы вернуться в меню")
+            
