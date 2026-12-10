@@ -4,7 +4,7 @@ from setuptools import setup, find_packages
 
 setup(
     name='recipes_coursework',
-    version='0.0.1',
+    version='0.0.2',
     packages=find_packages("."),
     scripts=['bin/recipes.py'],
     url='https://github.com/mashgrad/recipes_coursework/',
